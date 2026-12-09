@@ -1,0 +1,9 @@
+
+target/
+nbactions*.xml
+nbproject/private/
+.env
+.env.*
+*.dat
+*.log
+.DS_Store
